@@ -10,11 +10,11 @@ public class TextNormalizer {
             return "";
         }
 
-        System.out.println(text);
+        //System.out.println(text);
 
         String normalized = text.toLowerCase(Locale.ROOT);
 
-        System.out.println(normalized);
+        //System.out.println(normalized);
 
         normalized = normalized
                 .replace('ș', 's')
@@ -22,18 +22,18 @@ public class TextNormalizer {
                 .replace('ş', 's')
                 .replace('ţ', 't');
 
-        System.out.println(normalized);
+        //System.out.println(normalized);
 
         normalized = Normalizer.normalize(
                 normalized,
                 Normalizer.Form.NFD
         );
 
-        System.out.println(normalized);
+        //System.out.println(normalized);
 
         normalized = normalized.replaceAll("\\p{M}", "");
 
-        System.out.println(normalized);
+        //System.out.println(normalized);
 
         return normalized.trim().replaceAll("\\s+", " ");
     }
