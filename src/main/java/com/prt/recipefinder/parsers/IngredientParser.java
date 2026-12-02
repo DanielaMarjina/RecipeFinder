@@ -1,4 +1,4 @@
-package com.prt.recipefinder.parser;
+package com.prt.recipefinder.parsers;
 
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
