@@ -7,6 +7,7 @@ import com.prt.recipefinder.parsers.IngredientNameParser;
 import com.prt.recipefinder.parsers.IngredientParser;
 import com.prt.recipefinder.parsers.RecipeParser;
 import com.prt.recipefinder.parsers.TextNormalizer;
+import com.prt.recipefinder.service.RecipeService;
 
 import java.util.List;
 
@@ -48,7 +49,27 @@ public class Main {
 
         List<Recipe> recipes = RecipeLoader.loadRecipes();
 
-        for (Recipe recipe : recipes) {
+//        for (Recipe recipe : recipes) {
+//            System.out.println(recipe.getTitle());
+//        }
+        RecipeService service=new RecipeService(recipes);
+
+//        List<String> availableIngredients = List.of("piept de pui");
+//
+//        List<Recipe> results = service.searchByAnyIngredient(availableIngredients);
+//
+//        for (Recipe recipe : results) {
+//            System.out.println(recipe.getTitle());
+//        }
+
+        List<String> availableIngredients = List.of(
+                "piept de pui",
+                "paste"
+        );
+
+        List<Recipe> results = service.searchByAllIngredients(availableIngredients);
+
+        for (Recipe recipe : results) {
             System.out.println(recipe.getTitle());
         }
 
