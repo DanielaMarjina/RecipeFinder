@@ -1,5 +1,6 @@
 package com.prt.recipefinder.parsers;
 
+import java.util.ArrayList;
 import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -58,7 +59,6 @@ public class IngredientNameParser {
             "porumb",
             "mazare",
             "fasole",
-            "vinete",
 
             "mere",
             "banane",
@@ -128,5 +128,18 @@ public class IngredientNameParser {
         }
 
         return "";
+    }
+
+    public static List<String> extractIngredientNames(String text) {
+        String normalizedText = TextNormalizer.normalize(text);
+        Matcher matcher = INGREDIENT_PATTERN.matcher(normalizedText);
+
+        List<String> ingredients = new ArrayList<>();
+
+        while (matcher.find()) {
+            ingredients.add(matcher.group(1));
+        }
+
+        return ingredients;
     }
 }
