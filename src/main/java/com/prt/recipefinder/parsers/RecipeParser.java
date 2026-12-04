@@ -13,6 +13,10 @@ public class RecipeParser {
             "(\\d+)\\s*°?\\s*c"
     );
 
+    private static final Pattern SERVINGS_PATTERN = Pattern.compile(
+            "(\\d+)\\s*(portii|portie|servings|serving)"
+    );
+
     public static int extractPreparationTime(String text) {
         String normalizedText = TextNormalizer.normalize(text);
         Matcher matcher = TIME_PATTERN.matcher(normalizedText);
@@ -37,6 +41,17 @@ public class RecipeParser {
     public static int extractTemperature(String text) {
         String normalizedText = TextNormalizer.normalize(text);
         Matcher matcher = TEMPERATURE_PATTERN.matcher(normalizedText);
+
+        if (matcher.find()) {
+            return Integer.parseInt(matcher.group(1));
+        }
+
+        return 0;
+    }
+
+    public static int extractServings(String text) {
+        String normalizedText = TextNormalizer.normalize(text);
+        Matcher matcher = SERVINGS_PATTERN.matcher(normalizedText);
 
         if (matcher.find()) {
             return Integer.parseInt(matcher.group(1));
