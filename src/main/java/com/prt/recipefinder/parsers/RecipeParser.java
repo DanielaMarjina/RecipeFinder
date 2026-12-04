@@ -9,6 +9,10 @@ public class RecipeParser {
             "(\\d+)\\s*(minute|min|ore|ora|hour|hours)"
     );
 
+    private static final Pattern TEMPERATURE_PATTERN = Pattern.compile(
+            "(\\d+)\\s*°?\\s*c"
+    );
+
     public static int extractPreparationTime(String text) {
         String normalizedText = TextNormalizer.normalize(text);
         Matcher matcher = TIME_PATTERN.matcher(normalizedText);
@@ -28,5 +32,16 @@ public class RecipeParser {
         }
 
         return totalMinutes;
+    }
+
+    public static int extractTemperature(String text) {
+        String normalizedText = TextNormalizer.normalize(text);
+        Matcher matcher = TEMPERATURE_PATTERN.matcher(normalizedText);
+
+        if (matcher.find()) {
+            return Integer.parseInt(matcher.group(1));
+        }
+
+        return 0;
     }
 }
