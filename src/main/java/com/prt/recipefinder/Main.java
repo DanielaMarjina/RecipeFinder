@@ -1,6 +1,8 @@
 package com.prt.recipefinder;
 
+import com.prt.recipefinder.data.RecipeLoader;
 import com.prt.recipefinder.models.Ingredient;
+import com.prt.recipefinder.models.Recipe;
 import com.prt.recipefinder.parsers.IngredientNameParser;
 import com.prt.recipefinder.parsers.IngredientParser;
 import com.prt.recipefinder.parsers.RecipeParser;
@@ -28,20 +30,26 @@ public class Main {
 //        System.out.println(ingredient.getQuantity());
 //        System.out.println(ingredient.getUnit());
 
-        List<String> lines = List.of(
-                "500 g piept de pui",
-                "200 g cartofi",
-                "2 morcovi"
-        );
+//        List<String> lines = List.of(
+//                "500 g piept de pui",
+//                "200 g cartofi",
+//                "2 morcovi"
+//        );
+//
+//        List<Ingredient> ingredients = IngredientParser.parseIngredients(lines);
+//
+//        for (Ingredient ingredient : ingredients) {
+//            System.out.println(
+//                    ingredient.getName() + " - " +
+//                            ingredient.getQuantity() + " " +
+//                            ingredient.getUnit()
+//            );
+//        }
 
-        List<Ingredient> ingredients = IngredientParser.parseIngredients(lines);
+        List<Recipe> recipes = RecipeLoader.loadRecipes();
 
-        for (Ingredient ingredient : ingredients) {
-            System.out.println(
-                    ingredient.getName() + " - " +
-                            ingredient.getQuantity() + " " +
-                            ingredient.getUnit()
-            );
+        for (Recipe recipe : recipes) {
+            System.out.println(recipe.getTitle());
         }
 
 

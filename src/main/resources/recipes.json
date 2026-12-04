@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Paste cu pui",
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "paste",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "smantana",
+        "quantity": 100,
+        "unit": "ml"
+      }
+    ],
+    "instructions": "Fierbe pastele. Gateste puiul intr-o tigaie, adauga smantana si amesteca totul cu pastele.",
+    "preparationTime": 30,
+    "servings": 2,
+    "category": "Fel principal"
+  }
+]
