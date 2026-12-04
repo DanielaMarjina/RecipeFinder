@@ -3,10 +3,7 @@ package com.prt.recipefinder;
 import com.prt.recipefinder.data.RecipeLoader;
 import com.prt.recipefinder.models.Ingredient;
 import com.prt.recipefinder.models.Recipe;
-import com.prt.recipefinder.parsers.IngredientNameParser;
-import com.prt.recipefinder.parsers.IngredientParser;
-import com.prt.recipefinder.parsers.RecipeParser;
-import com.prt.recipefinder.parsers.TextNormalizer;
+import com.prt.recipefinder.parsers.*;
 import com.prt.recipefinder.service.RecipeService;
 
 import java.util.List;
@@ -36,14 +33,26 @@ public class Main {
 //            );
 //        }
 
-        List<Recipe> results = service.getAllRecipes();
+//        List<Recipe> results = service.getAllRecipes();
+//
+//        for (Recipe recipe : results) {
+//            System.out.println(
+//                    recipe.getTitle() + " - " +
+//                            recipe.getPreparationTime() + " minute"
+//            );
+//        }
 
-        for (Recipe recipe : results) {
-            System.out.println(
-                    recipe.getTitle() + " - " +
-                            recipe.getPreparationTime() + " minute"
-            );
-        }
+//        Recipe recipe = service.findByTitle("paste cu pui si smantana");
+//
+//        if (recipe != null) {
+//            System.out.println(recipe.getTitle());
+//        } else {
+//            System.out.println("Recipe not found!");
+//        }
+
+        String content = RecipeTextAnalyzer.readFile("sample-recipe.txt");
+
+        RecipeTextAnalyzer.analyzeRecipe(content);
 
 
     }

@@ -16,6 +16,19 @@ public class RecipeService {
         return recipes;
     }
 
+    public Recipe findByTitle(String title) {
+
+        String normalizedTitle = TextNormalizer.normalize(title);
+
+        return recipes.stream()
+                .filter(recipe ->
+                        TextNormalizer.normalize(recipe.getTitle())
+                                .equals(normalizedTitle)
+                )
+                .findFirst()
+                .orElse(null);
+    }
+
     public List<Recipe> searchByAnyIngredient(List<String> availableIngredients) {
         return recipes.stream()
                 .filter(recipe -> recipe.getIngredients().stream()
