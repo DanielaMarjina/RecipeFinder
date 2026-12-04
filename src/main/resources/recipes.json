@@ -1,6 +1,6 @@
 [
   {
-    "title": "Paste cu pui",
+    "title": "Paste cu pui si smantana",
     "ingredients": [
       {
         "name": "piept de pui",
@@ -14,13 +14,769 @@
       },
       {
         "name": "smantana",
+        "quantity": 150,
+        "unit": "ml"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 2,
+        "unit": "catei"
+      }
+    ],
+    "instructions": "Fierbe pastele. Taie puiul cubulete si gateste-l intr-o tigaie. Adauga usturoiul si smantana, apoi amesteca sosul cu pastele.",
+    "preparationTime": 30,
+    "servings": 2,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Cartofi la cuptor cu rozmarin",
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "quantity": 700,
+        "unit": "g"
+      },
+      {
+        "name": "ulei de masline",
+        "quantity": 2,
+        "unit": "linguri"
+      },
+      {
+        "name": "rozmarin",
+        "quantity": 1,
+        "unit": "lingurita"
+      },
+      {
+        "name": "sare",
+        "quantity": 1,
+        "unit": "lingurita"
+      }
+    ],
+    "instructions": "Taie cartofii wedges, amesteca-i cu ulei, rozmarin si sare. Coace-i pana devin aurii si fragezi.",
+    "preparationTime": 45,
+    "servings": 3,
+    "category": "Garnitura"
+  },
+  {
+    "title": "Omleta cu branza si rosii",
+    "ingredients": [
+      {
+        "name": "oua",
+        "quantity": 3,
+        "unit": "buc"
+      },
+      {
+        "name": "branza",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "rosii",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "unt",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ],
+    "instructions": "Bate ouale, adauga branza sfaramata si rosiile taiate. Gateste compozitia in unt, la foc mic.",
+    "preparationTime": 10,
+    "servings": 1,
+    "category": "Mic dejun"
+  },
+  {
+    "title": "Supa crema de morcovi",
+    "ingredients": [
+      {
+        "name": "morcovi",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "cartofi",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "ceapa",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "smantana",
         "quantity": 100,
         "unit": "ml"
       }
     ],
-    "instructions": "Fierbe pastele. Gateste puiul intr-o tigaie, adauga smantana si amesteca totul cu pastele.",
+    "instructions": "Fierbe morcovii, cartoful si ceapa pana se inmoaie. Paseaza legumele, adauga smantana si potriveste de sare.",
+    "preparationTime": 35,
+    "servings": 4,
+    "category": "Supa"
+  },
+  {
+    "title": "Orez cu legume",
+    "ingredients": [
+      {
+        "name": "orez",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "ardei gras",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "mazare",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "ceapa",
+        "quantity": 1,
+        "unit": "buc"
+      }
+    ],
+    "instructions": "Caleste ceapa si legumele tocate. Adauga orezul si apa, apoi fierbe la foc mic pana cand orezul este gata.",
+    "preparationTime": 30,
+    "servings": 3,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Salata greceasca",
+    "ingredients": [
+      {
+        "name": "rosii",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "castraveti",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "branza feta",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "masline",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "ulei de masline",
+        "quantity": 1,
+        "unit": "lingura"
+      }
+    ],
+    "instructions": "Taie rosiile si castravetii, adauga branza feta si maslinele. Stropeste cu ulei de masline si amesteca usor.",
+    "preparationTime": 15,
+    "servings": 2,
+    "category": "Salata"
+  },
+  {
+    "title": "Clatite simple",
+    "ingredients": [
+      {
+        "name": "faina",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "lapte",
+        "quantity": 300,
+        "unit": "ml"
+      },
+      {
+        "name": "oua",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "zahar",
+        "quantity": 1,
+        "unit": "lingura"
+      }
+    ],
+    "instructions": "Amesteca faina, laptele, ouale si zaharul pana obtii un aluat fluid. Coace clatitele intr-o tigaie antiaderenta.",
+    "preparationTime": 25,
+    "servings": 4,
+    "category": "Desert"
+  },
+  {
+    "title": "Bruschete cu rosii",
+    "ingredients": [
+      {
+        "name": "paine",
+        "quantity": 4,
+        "unit": "felii"
+      },
+      {
+        "name": "rosii",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 1,
+        "unit": "catel"
+      },
+      {
+        "name": "busuioc",
+        "quantity": 5,
+        "unit": "frunze"
+      },
+      {
+        "name": "ulei de masline",
+        "quantity": 1,
+        "unit": "lingura"
+      }
+    ],
+    "instructions": "Prajeste feliile de paine. Freaca-le cu usturoi, apoi adauga rosiile cubulete, busuiocul si uleiul.",
+    "preparationTime": 12,
+    "servings": 2,
+    "category": "Aperitiv"
+  },
+  {
+    "title": "Somon la cuptor cu lamaie",
+    "ingredients": [
+      {
+        "name": "somon",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "lamai",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "ulei de masline",
+        "quantity": 1,
+        "unit": "lingura"
+      },
+      {
+        "name": "sare",
+        "quantity": 1,
+        "unit": "dupa gust"
+      },
+      {
+        "name": "piper",
+        "quantity": 1,
+        "unit": "dupa gust"
+      }
+    ],
+    "instructions": "Asaza somonul intr-o tava, stropeste cu ulei si suc de lamaie. Condimenteaza si coace la 180°C aproximativ 20 de minute.",
     "preparationTime": 30,
     "servings": 2,
     "category": "Fel principal"
+  },
+  {
+    "title": "Tocanita de ciuperci",
+    "ingredients": [
+      {
+        "name": "ciuperci",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "ceapa",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 2,
+        "unit": "catei"
+      },
+      {
+        "name": "smantana",
+        "quantity": 100,
+        "unit": "ml"
+      },
+      {
+        "name": "patrunjel",
+        "quantity": 1,
+        "unit": "legatura"
+      }
+    ],
+    "instructions": "Caleste ceapa, adauga ciupercile feliate si gateste pana scade lichidul. Pune usturoiul si smantana, apoi presara patrunjel.",
+    "preparationTime": 25,
+    "servings": 3,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Salata cu ton si porumb",
+    "ingredients": [
+      {
+        "name": "ton",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "porumb",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "rosii",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "castraveti",
+        "quantity": 1,
+        "unit": "buc"
+      }
+    ],
+    "instructions": "Scurge tonul si porumbul. Taie legumele, combina toate ingredientele si asezoneaza dupa gust.",
+    "preparationTime": 10,
+    "servings": 2,
+    "category": "Salata"
+  },
+  {
+    "title": "Chiftelute la cuptor",
+    "ingredients": [
+      {
+        "name": "carne tocata",
+        "quantity": 500,
+        "unit": "g"
+      },
+      {
+        "name": "oua",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "ceapa",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "pesmet",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "patrunjel",
+        "quantity": 1,
+        "unit": "legatura"
+      }
+    ],
+    "instructions": "Amesteca ingredientele, formeaza chiftelute si asaza-le intr-o tava. Coace la 190°C pana sunt bine gatite.",
+    "preparationTime": 40,
+    "servings": 4,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Budinca de chia cu banane",
+    "ingredients": [
+      {
+        "name": "seminte de chia",
+        "quantity": 3,
+        "unit": "linguri"
+      },
+      {
+        "name": "lapte",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "banane",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "miere",
+        "quantity": 1,
+        "unit": "lingurita"
+      }
+    ],
+    "instructions": "Amesteca semintele de chia cu laptele si mierea. Lasa la rece cel putin doua ore, apoi adauga banana felii.",
+    "preparationTime": 10,
+    "servings": 1,
+    "category": "Desert"
+  },
+  {
+    "title": "Paste cu sos de rosii",
+    "ingredients": [
+      {
+        "name": "paste",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "rosii",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 2,
+        "unit": "catei"
+      },
+      {
+        "name": "busuioc",
+        "quantity": 1,
+        "unit": "lingurita"
+      },
+      {
+        "name": "ulei de masline",
+        "quantity": 1,
+        "unit": "lingura"
+      }
+    ],
+    "instructions": "Fierbe pastele. Gateste rosiile cu usturoiul si uleiul, adauga busuiocul si amesteca sosul cu pastele.",
+    "preparationTime": 25,
+    "servings": 2,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Cartofi gratinati",
+    "ingredients": [
+      {
+        "name": "cartofi",
+        "quantity": 600,
+        "unit": "g"
+      },
+      {
+        "name": "smantana",
+        "quantity": 200,
+        "unit": "ml"
+      },
+      {
+        "name": "cascaval",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 1,
+        "unit": "catel"
+      }
+    ],
+    "instructions": "Taie cartofii subtire si asaza-i intr-un vas. Toarna smantana, adauga usturoiul si cascavalul, apoi coace la 180°C pana se rumenesc.",
+    "preparationTime": 55,
+    "servings": 4,
+    "category": "Garnitura"
+  },
+  {
+    "title": "Pui cu legume la tigaie",
+    "ingredients": [
+      {
+        "name": "piept de pui",
+        "quantity": 300,
+        "unit": "g"
+      },
+      {
+        "name": "ardei gras",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "dovlecei",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "morcovi",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "sos de soia",
+        "quantity": 2,
+        "unit": "linguri"
+      }
+    ],
+    "instructions": "Taie puiul si legumele fasii. Gateste puiul intr-o tigaie, adauga legumele si sosul de soia si soteaza pana se inmoaie.",
+    "preparationTime": 25,
+    "servings": 2,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Iaurt cu fructe si nuci",
+    "ingredients": [
+      {
+        "name": "iaurt grecesc",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "banane",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "afine",
+        "quantity": 50,
+        "unit": "g"
+      },
+      {
+        "name": "nuci",
+        "quantity": 20,
+        "unit": "g"
+      },
+      {
+        "name": "miere",
+        "quantity": 1,
+        "unit": "lingurita"
+      }
+    ],
+    "instructions": "Pune iaurtul intr-un bol. Adauga fructele taiate, afinele, nucile tocate si mierea.",
+    "preparationTime": 5,
+    "servings": 1,
+    "category": "Mic dejun"
+  },
+  {
+    "title": "Mamaliga cu branza si smantana",
+    "ingredients": [
+      {
+        "name": "malai",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "branza",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "smantana",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "sare",
+        "quantity": 1,
+        "unit": "lingurita"
+      }
+    ],
+    "instructions": "Fierbe apa cu sare si adauga malaiul treptat, amestecand. Serveste mamaliga cu branza sfaramata si smantana.",
+    "preparationTime": 25,
+    "servings": 2,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Briose cu mere si scortisoara",
+    "ingredients": [
+      {
+        "name": "faina",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "mere",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "oua",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "zahar",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "scortisoara",
+        "quantity": 1,
+        "unit": "lingurita"
+      }
+    ],
+    "instructions": "Amesteca ingredientele, incorporeaza merele rase si scortisoara. Pune aluatul in forme si coace la 180°C aproximativ 25 de minute.",
+    "preparationTime": 40,
+    "servings": 6,
+    "category": "Desert"
+  },
+  {
+    "title": "Broccoli cu usturoi la tigaie",
+    "ingredients": [
+      {
+        "name": "broccoli",
+        "quantity": 400,
+        "unit": "g"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 2,
+        "unit": "catei"
+      },
+      {
+        "name": "ulei de masline",
+        "quantity": 1,
+        "unit": "lingura"
+      },
+      {
+        "name": "lamaie",
+        "quantity": 1,
+        "unit": "buc"
+      }
+    ],
+    "instructions": "Fierbe broccoli cateva minute, apoi soteaza-l cu usturoi si ulei. Stropeste cu suc de lamaie inainte de servire.",
+    "preparationTime": 15,
+    "servings": 2,
+    "category": "Garnitura"
+  },
+  {
+    "title": "Sandvis cald cu mozzarella",
+    "ingredients": [
+      {
+        "name": "paine",
+        "quantity": 2,
+        "unit": "felii"
+      },
+      {
+        "name": "mozzarella",
+        "quantity": 80,
+        "unit": "g"
+      },
+      {
+        "name": "rosii",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "busuioc",
+        "quantity": 3,
+        "unit": "frunze"
+      }
+    ],
+    "instructions": "Asaza mozzarella, rosiile si busuiocul intre feliile de paine. Prajeste sandvisul intr-o tigaie sau presa pana se topeste branza.",
+    "preparationTime": 8,
+    "servings": 1,
+    "category": "Mic dejun"
+  },
+  {
+    "title": "Supa de linte",
+    "ingredients": [
+      {
+        "name": "linte",
+        "quantity": 200,
+        "unit": "g"
+      },
+      {
+        "name": "morcovi",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "ceapa",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "usturoi",
+        "quantity": 2,
+        "unit": "catei"
+      },
+      {
+        "name": "bulion",
+        "quantity": 2,
+        "unit": "linguri"
+      }
+    ],
+    "instructions": "Caleste ceapa si morcovul, adauga lintea spalata, usturoiul, bulionul si apa. Fierbe pana cand lintea devine moale.",
+    "preparationTime": 45,
+    "servings": 4,
+    "category": "Supa"
+  },
+  {
+    "title": "Frittata cu spanac",
+    "ingredients": [
+      {
+        "name": "oua",
+        "quantity": 4,
+        "unit": "buc"
+      },
+      {
+        "name": "spanac",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "parmezan",
+        "quantity": 30,
+        "unit": "g"
+      },
+      {
+        "name": "unt",
+        "quantity": 10,
+        "unit": "g"
+      }
+    ],
+    "instructions": "Caleste spanacul in unt. Toarna ouale batute, presara parmezan si gateste la foc mic pana se incheaga.",
+    "preparationTime": 20,
+    "servings": 2,
+    "category": "Mic dejun"
+  },
+  {
+    "title": "Peste cu orez si lamaie",
+    "ingredients": [
+      {
+        "name": "somon",
+        "quantity": 250,
+        "unit": "g"
+      },
+      {
+        "name": "orez",
+        "quantity": 150,
+        "unit": "g"
+      },
+      {
+        "name": "lamai",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "patrunjel",
+        "quantity": 1,
+        "unit": "legatura"
+      }
+    ],
+    "instructions": "Fierbe orezul. Gateste somonul la tigaie sau la cuptor, adauga suc de lamaie si serveste cu patrunjel.",
+    "preparationTime": 30,
+    "servings": 2,
+    "category": "Fel principal"
+  },
+  {
+    "title": "Salata de avocado si ou",
+    "ingredients": [
+      {
+        "name": "avocado",
+        "quantity": 1,
+        "unit": "buc"
+      },
+      {
+        "name": "oua",
+        "quantity": 2,
+        "unit": "buc"
+      },
+      {
+        "name": "rosii cherry",
+        "quantity": 100,
+        "unit": "g"
+      },
+      {
+        "name": "salata verde",
+        "quantity": 50,
+        "unit": "g"
+      }
+    ],
+    "instructions": "Fierbe ouale si taie-le. Combina-le cu avocado, rosiile cherry si salata verde.",
+    "preparationTime": 15,
+    "servings": 1,
+    "category": "Salata"
   }
 ]

@@ -59,6 +59,9 @@ public class IngredientNameParser {
             "porumb",
             "mazare",
             "fasole",
+            "masline",
+            "lamaie",
+            "linte",
 
             "mere",
             "banane",

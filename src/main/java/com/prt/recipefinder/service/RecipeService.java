@@ -12,6 +12,10 @@ public class RecipeService {
         this.recipes = recipes;
     }
 
+    public List<Recipe> getAllRecipes() {
+        return recipes;
+    }
+
     public List<Recipe> searchByAnyIngredient(List<String> availableIngredients) {
         return recipes.stream()
                 .filter(recipe -> recipe.getIngredients().stream()
@@ -33,6 +37,24 @@ public class RecipeService {
                                                 TextNormalizer.normalize(ingredient.getName())
                                                         .equals(TextNormalizer.normalize(searchIngredient))
                                         )
+                        )
+                )
+                .toList();
+    }
+
+    public List<Recipe> filterByMaxPreparationTime(int maxMinutes) {
+
+        return recipes.stream()
+                .filter(recipe -> recipe.getPreparationTime() <= maxMinutes)
+                .toList();
+    }
+
+    public List<Recipe> sortByPreparationTime() {
+        return recipes.stream()
+                .sorted((recipe1, recipe2) ->
+                        Integer.compare(
+                                recipe1.getPreparationTime(),
+                                recipe2.getPreparationTime()
                         )
                 )
                 .toList();

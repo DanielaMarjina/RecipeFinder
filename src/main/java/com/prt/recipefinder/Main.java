@@ -15,62 +15,34 @@ public class Main {
 
     public static void main(String[] args) {
         System.out.println("Welcome to RecipeFinder!");
-        String text="Eu am 500 g de pui si 200 g cartofi cu 2 morcovi si am timp 1 ora si 30 minute si vreau sa gatesc la 200 C si vreau 2 portii";
-        //System.out.println(IngredientParser.extractQuantity(text));
-        //System.out.println(TextNormalizer.normalize("Croșetă    (substantiv feminin) este un ac lung, cu vârful îndoit ca un cârlig."));
-        //System.out.println(IngredientParser.extractUnit(text));
-        //System.out.println(IngredientNameParser.extractIngredientName(text));
-        //System.out.println(RecipeParser.extractPreparationTime(text));
-        //System.out.println(RecipeParser.extractTemperature(text));
-        //System.out.println(RecipeParser.extractServings(text));
-        //System.out.println(IngredientNameParser.extractIngredientNames(text));
 
-        //Ingredient ingredient = IngredientParser.parseIngredient("500 g piept de pui");
-
-//        System.out.println(ingredient.getName());
-//        System.out.println(ingredient.getQuantity());
-//        System.out.println(ingredient.getUnit());
-
-//        List<String> lines = List.of(
-//                "500 g piept de pui",
-//                "200 g cartofi",
-//                "2 morcovi"
-//        );
+        List<Recipe> recipes=RecipeLoader.loadRecipes();
+        RecipeService service=new RecipeService(recipes);
+//        List<Recipe> results = service.filterByMaxPreparationTime(30);
 //
-//        List<Ingredient> ingredients = IngredientParser.parseIngredients(lines);
-//
-//        for (Ingredient ingredient : ingredients) {
+//        for (Recipe recipe : results) {
 //            System.out.println(
-//                    ingredient.getName() + " - " +
-//                            ingredient.getQuantity() + " " +
-//                            ingredient.getUnit()
+//                    recipe.getTitle() + " - " +
+//                            recipe.getPreparationTime() + " minute"
 //            );
 //        }
 
-        List<Recipe> recipes = RecipeLoader.loadRecipes();
-
-//        for (Recipe recipe : recipes) {
-//            System.out.println(recipe.getTitle());
-//        }
-        RecipeService service=new RecipeService(recipes);
-
-//        List<String> availableIngredients = List.of("piept de pui");
-//
-//        List<Recipe> results = service.searchByAnyIngredient(availableIngredients);
+//        List<Recipe> results = service.sortByPreparationTime();
 //
 //        for (Recipe recipe : results) {
-//            System.out.println(recipe.getTitle());
+//            System.out.println(
+//                    recipe.getTitle() + " - " +
+//                            recipe.getPreparationTime() + " minute"
+//            );
 //        }
 
-        List<String> availableIngredients = List.of(
-                "piept de pui",
-                "paste"
-        );
-
-        List<Recipe> results = service.searchByAllIngredients(availableIngredients);
+        List<Recipe> results = service.getAllRecipes();
 
         for (Recipe recipe : results) {
-            System.out.println(recipe.getTitle());
+            System.out.println(
+                    recipe.getTitle() + " - " +
+                            recipe.getPreparationTime() + " minute"
+            );
         }
 
 
