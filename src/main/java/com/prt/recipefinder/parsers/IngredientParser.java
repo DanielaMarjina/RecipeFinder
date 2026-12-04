@@ -1,5 +1,9 @@
 package com.prt.recipefinder.parsers;
 
+import com.prt.recipefinder.models.Ingredient;
+
+import java.util.ArrayList;
+import java.util.List;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -32,5 +36,27 @@ public class IngredientParser {
         }
 
         return "";
+    }
+
+    public static Ingredient parseIngredient(String text) {
+        String name = IngredientNameParser.extractIngredientName(text);
+        double quantity = extractQuantity(text);
+        String unit = extractUnit(text);
+
+        return new Ingredient(name, quantity, unit);
+    }
+
+    public static List<Ingredient> parseIngredients(List<String> lines) {
+        List<Ingredient> ingredients = new ArrayList<>();
+
+        for (String line : lines) {
+            Ingredient ingredient = parseIngredient(line);
+
+            if (!ingredient.getName().isEmpty()) {
+                ingredients.add(ingredient);
+            }
+        }
+
+        return ingredients;
     }
 }

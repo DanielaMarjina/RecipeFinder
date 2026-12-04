@@ -1,9 +1,12 @@
 package com.prt.recipefinder;
 
+import com.prt.recipefinder.models.Ingredient;
 import com.prt.recipefinder.parsers.IngredientNameParser;
 import com.prt.recipefinder.parsers.IngredientParser;
 import com.prt.recipefinder.parsers.RecipeParser;
 import com.prt.recipefinder.parsers.TextNormalizer;
+
+import java.util.List;
 
 public class Main {
 
@@ -17,6 +20,30 @@ public class Main {
         //System.out.println(RecipeParser.extractPreparationTime(text));
         //System.out.println(RecipeParser.extractTemperature(text));
         //System.out.println(RecipeParser.extractServings(text));
-        System.out.println(IngredientNameParser.extractIngredientNames(text));
+        //System.out.println(IngredientNameParser.extractIngredientNames(text));
+
+        //Ingredient ingredient = IngredientParser.parseIngredient("500 g piept de pui");
+
+//        System.out.println(ingredient.getName());
+//        System.out.println(ingredient.getQuantity());
+//        System.out.println(ingredient.getUnit());
+
+        List<String> lines = List.of(
+                "500 g piept de pui",
+                "200 g cartofi",
+                "2 morcovi"
+        );
+
+        List<Ingredient> ingredients = IngredientParser.parseIngredients(lines);
+
+        for (Ingredient ingredient : ingredients) {
+            System.out.println(
+                    ingredient.getName() + " - " +
+                            ingredient.getQuantity() + " " +
+                            ingredient.getUnit()
+            );
+        }
+
+
     }
 }
