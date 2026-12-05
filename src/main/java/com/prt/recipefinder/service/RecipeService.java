@@ -3,6 +3,7 @@ package com.prt.recipefinder.service;
 import com.prt.recipefinder.models.Recipe;
 import com.prt.recipefinder.parsers.TextNormalizer;
 
+import java.util.Comparator;
 import java.util.List;
 
 public class RecipeService {
@@ -64,12 +65,7 @@ public class RecipeService {
 
     public List<Recipe> sortByPreparationTime() {
         return recipes.stream()
-                .sorted((recipe1, recipe2) ->
-                        Integer.compare(
-                                recipe1.getPreparationTime(),
-                                recipe2.getPreparationTime()
-                        )
-                )
+                .sorted(Comparator.comparingInt(Recipe::getPreparationTime))
                 .toList();
     }
 }

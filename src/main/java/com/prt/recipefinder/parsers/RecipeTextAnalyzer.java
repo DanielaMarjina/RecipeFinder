@@ -1,4 +1,3 @@
-
 package com.prt.recipefinder.parsers;
 
 import com.prt.recipefinder.models.Ingredient;
