@@ -37,7 +37,7 @@ public class ConsoleMenu {
         do {
             showMenu();
 
-            option = scanner.nextInt();
+            option = readInt();
             scanner.nextLine();
 
             switch (option) {
@@ -54,6 +54,15 @@ public class ConsoleMenu {
         } while (option != 0);
     }
 
+    private int readInt() {
+        while (!scanner.hasNextInt()) {
+            System.out.print("Please enter a valid number: ");
+            scanner.nextLine();
+        }
+
+        return scanner.nextInt();
+    }
+
     private void searchRecipes() {
         System.out.print("Enter available ingredients (separated by comma): ");
         String input = scanner.nextLine();
@@ -67,7 +76,7 @@ public class ConsoleMenu {
         System.out.println("2. Recipes containing ALL ingredients");
         System.out.print("Choose search mode: ");
 
-        int mode = scanner.nextInt();
+        int mode = readInt();
         scanner.nextLine();
 
         List<Recipe> results;
@@ -112,7 +121,7 @@ public class ConsoleMenu {
 
     private void filterRecipes() {
         System.out.print("Enter maximum preparation time (minutes): ");
-        int maxMinutes = scanner.nextInt();
+        int maxMinutes = readInt();
         scanner.nextLine();
 
         List<Recipe> results =
