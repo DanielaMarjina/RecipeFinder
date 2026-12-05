@@ -26,18 +26,31 @@ public class RecipeTextAnalyzer {
         }
     }
 
-    public static String extractTitle(String content){
-        return content.lines().map(String::trim)
-                .filter(line -> !line.isEmpty()).findFirst().orElse("");
+    public static String extractTitle(String content) {
+        return content.lines()
+                .map(String::trim)
+                .filter(line -> !line.isEmpty())
+                .findFirst()
+                .orElse("");
     }
 
     public static List<Ingredient> extractIngredients(String content) {
-
         List<String> lines = content.lines()
-                .filter(line -> !line.isBlank())
+                .map(String::trim)
                 .toList();
 
-        return IngredientParser.parseIngredients(lines);
+        int start = lines.indexOf("Ingrediente:");
+
+        if (start == -1) {
+            return List.of();
+        }
+
+        List<String> ingredientLines = lines.subList(start + 1, lines.size())
+                .stream()
+                .takeWhile(line -> !line.isEmpty())
+                .toList();
+
+        return IngredientParser.parseIngredients(ingredientLines);
     }
 
     public static int extractPreparationTime(String content) {
@@ -53,10 +66,9 @@ public class RecipeTextAnalyzer {
     }
 
     public static void analyzeRecipe(String content) {
+        System.out.println("\n===== RECIPE ANALYSIS =====");
 
-        System.out.println("=== RECIPE ANALYSIS ===");
-
-        System.out.println("\nRecipe name: "+extractTitle(content));
+        System.out.println("\nRecipe name: " + extractTitle(content));
 
         System.out.println("\nIngredients:");
 
@@ -78,5 +90,24 @@ public class RecipeTextAnalyzer {
 
         System.out.println("Servings: "
                 + extractServings(content));
+    }
+
+    public static void analyzeRecipes(String content) {
+        String[] recipes = content.split("(?m)^---\\s*$");
+
+        int recipeNumber = 1;
+
+        for (String recipe : recipes) {
+
+            if (!recipe.isBlank()) {
+                System.out.println("\n========== RECIPE "
+                        + recipeNumber + " ==========");
+
+                analyzeRecipe(recipe);
+                recipeNumber++;
+            }
+        }
+
+        System.out.println("\nTotal recipes analyzed: " + (recipeNumber - 1));
     }
 }

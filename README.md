@@ -2,12 +2,11 @@
 
 ## 1. Descriere
 
-RecipeFinder este o aplicație Java de tip CLI care permite utilizatorilor să găsească rețete pe baza ingredientelor
-disponibile.
+RecipeFinder este o aplicație Java de tip CLI care permite căutarea rețetelor pe baza ingredientelor disponibile.
 
-Aplicația oferă posibilitatea de a căuta rețete, de a le filtra după timpul de preparare, de a le sorta și de a
-vizualiza detaliile acestora. De asemenea, poate analiza fișiere text care conțin rețete, utilizând expresii regulate
-pentru extragerea informațiilor relevante.
+Aplicația oferă funcționalități de căutare, filtrare după timpul de preparare, sortare și vizualizare a detaliilor
+rețetelor. De asemenea, include un parser care analizează fișiere TXT și extrage informații despre rețete folosind
+expresii regulate.
 
 ## 2. Tehnologii utilizate
 
@@ -24,11 +23,11 @@ pentru extragerea informațiilor relevante.
 - Filtrarea rețetelor după timpul maxim de preparare.
 - Sortarea rețetelor în funcție de timpul de preparare.
 - Vizualizarea detaliilor unei rețete.
-- Analizarea fișierelor TXT și extragerea informațiilor cu ajutorul expresiilor regulate.
+- Analizarea unuia sau mai multor rețete dintr-un fișier TXT.
 
 ## 4. Expresii regulate utilizate
 
-Aplicația utilizează șase expresii regulate pentru analiza textului:
+Aplicația utilizează șase expresii regulate pentru extragerea informațiilor din text:
 
 1. **Cantități** – identifică valori numerice întregi și zecimale.
 2. **Unități de măsură** – identifică unități precum g, kg, ml și lingurițe.
@@ -41,7 +40,7 @@ Aplicația utilizează șase expresii regulate pentru analiza textului:
 
 ### Cerințe preliminare
 
-- Java Development Kit (JDK) 21 sau o versiune compatibilă.
+- Java Development Kit (JDK) 21.
 - Apache Maven.
 - Un IDE precum IntelliJ IDEA (opțional).
 
@@ -49,7 +48,7 @@ Aplicația utilizează șase expresii regulate pentru analiza textului:
 
 1. Descarcă sau clonează proiectul.
 2. Deschide proiectul în IntelliJ IDEA sau într-un terminal.
-3. Asigură-te că Maven a descărcat dependențele din `pom.xml`.
+3. Așteaptă descărcarea dependențelor Maven din `pom.xml`.
 4. Rulează clasa `Main.java`.
 
 ## 6. Utilizare
@@ -67,12 +66,15 @@ După pornirea aplicației, utilizatorul poate selecta una dintre opțiunile men
 0. Exit
 ```
 
-Pentru analiza unui fișier TXT, acesta trebuie plasat în `src/main/resources`. De exemplu, utilizatorul poate introduce
-`sample-recipe.txt`.
+Pentru analiza textului, fișierul TXT trebuie plasat în `src/main/resources`. Acesta poate conține una sau mai multe
+rețete, separate printr-o linie care conține `---`.
+
+Exemplu: `recipes.txt`.
 
 ## 7. Date utilizate
 
-Rețetele sunt stocate în fișierul `recipes.json`, care conține informații structurate despre titlu, ingrediente,
-cantități, instrucțiuni, timpul de preparare, numărul de porții și categoria rețetei.
+Rețetele utilizate de funcționalitățile principale ale aplicației sunt stocate în `recipes.json`. Fișierul conține
+informații structurate despre titlu, ingrediente, cantități, instrucțiuni, timpul de preparare, numărul de porții și
+categoria rețetei.
 
-Fișierele TXT sunt utilizate separat pentru demonstrarea extragerii informațiilor din conținut textual neprelucrat.
+Fișierele TXT sunt utilizate separat pentru demonstrarea extragerii informațiilor din text folosind expresii regulate.

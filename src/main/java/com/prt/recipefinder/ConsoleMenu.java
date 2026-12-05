@@ -46,7 +46,7 @@ public class ConsoleMenu {
                 case 3 -> filterRecipes();
                 case 4 -> sortRecipes();
                 case 5 -> viewRecipeDetails();
-                case 6 -> analyzeRecipeFromFile();
+                case 6 -> analyzeRecipesFromFile();
                 case 0 -> System.out.println("Goodbye!");
                 default -> System.out.println("Invalid option!");
             }
@@ -181,13 +181,13 @@ public class ConsoleMenu {
         System.out.println(recipe.getInstructions());
     }
 
-    private void analyzeRecipeFromFile() {
+    private void analyzeRecipesFromFile() {
         System.out.print("Enter TXT file name: ");
         String fileName = scanner.nextLine();
 
         try {
             String content = RecipeTextAnalyzer.readFile(fileName);
-            RecipeTextAnalyzer.analyzeRecipe(content);
+            RecipeTextAnalyzer.analyzeRecipes(content);
         } catch (RuntimeException e) {
             System.out.println("Could not analyze recipe: " + e.getMessage());
         }
